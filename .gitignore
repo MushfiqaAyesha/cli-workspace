@@ -1,0 +1,15 @@
+# Android SDK (Local installation in Termux)
+android-dev/android-sdk/
+local.properties
+
+# Gradle and Build Artifacts
+.gradle/
+build/
+app/build/
+*.apk
+
+# IDE and System
+.idea/
+*.iml
+.DS_Store
+*.swp
